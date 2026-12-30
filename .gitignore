@@ -1,0 +1,8 @@
+# The signing keys never belong here
+*.jks
+*.keystore
+keys/
+*.aab
+*.zip
+*.apk
+!download/ThumbRemote.apk
